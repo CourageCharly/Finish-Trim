@@ -1,26 +1,165 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f4f0e8;
+  --foreground: #1c1915;
+  --ivory: #f7f4ef;
+  --ink: #1c1915;
+  --haven-black: #292118;
+  --stone: #5e564e;
+  --muted: #4a453f;
+  --line: #e3dcd2;
+  --bronze: #6e5b45;
+  --sand: #ebe4d8;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ivory: var(--ivory);
+  --color-ink: var(--ink);
+  --color-haven-black: var(--haven-black);
+  --color-stone: var(--stone);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-bronze: var(--bronze);
+  --color-sand: var(--sand);
+  --font-sans: var(--font-outfit), "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: var(--font-cormorant), "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    /* A classic scrollbar is only on the right. Keeping it out of the layout
+       makes the 70 / 60 / 30 / 5% page padding the same on both sides. */
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-outfit), "Avenir Next", "Segoe UI", sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+
+  img,
+  video,
+  svg {
+    max-width: 100%;
+  }
+
+  .grid > * {
+    min-width: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: var(--font-cormorant), "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    font-weight: 500;
+  }
+
+  ::selection {
+    background: #e4d8c8;
+    color: #1c1915;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .width-layout {
+    @apply mx-auto w-full max-w-[1600px] px-[5%] sm:px-[30px] lg:px-[60px] xl:px-[70px];
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center border-0 bg-ink px-7 py-3 text-[0.72rem] font-medium uppercase tracking-[0.18em] text-ivory outline-none transition-[color,background-color,transform] duration-300 hover:-translate-y-px hover:bg-bronze focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+  }
+
+  .field {
+    @apply mt-2 w-full border-0 border-b border-line bg-transparent px-0 py-3 text-base text-ink outline-none transition-colors focus:border-ink;
+  }
+}
+
+html.nav-open {
+  overflow: hidden;
+}
+
+@keyframes header-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body > header {
+  animation: header-in 700ms ease both;
+}
+
+html.motion main > section,
+html.motion main > header,
+html.motion main > article,
+html.motion .rise,
+html.motion footer {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+html.motion main > section.is-in,
+html.motion main > header.is-in,
+html.motion main > article.is-in,
+html.motion .rise.is-in,
+html.motion footer.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.photo-zoom {
+  transform: translateZ(0);
+  transition: transform 700ms ease;
+}
+
+.group:hover .photo-zoom {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .photo-zoom,
+  .group:hover .photo-zoom,
+  .btn:hover {
+    transition: none;
+    transform: none;
+  }
+
+  body > header,
+  html.motion main > section,
+  html.motion main > header,
+  html.motion main > article,
+  html.motion .rise,
+  html.motion footer {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
