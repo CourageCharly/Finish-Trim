@@ -7,7 +7,7 @@ import { orderLink, products, shopGroups } from "@/lib/shop";
 export const metadata: Metadata = {
   title: "Shop",
   description:
-    "Sofas, chairs, tables, lamps, and linen from Finish & Trim. Order on WhatsApp.",
+    "Sofas, chairs, tables, and lamps from Finish & Trim. Order on WhatsApp.",
 };
 
 export default function ShopPage() {
@@ -38,7 +38,7 @@ export default function ShopPage() {
       <section className="bg-ivory">
         <PageWrapper className="py-12 sm:py-16">
           <p className="max-w-[40rem] text-lg leading-relaxed text-muted">
-            Seating, tables, light, and linen for a modern Nigerian house. Order on WhatsApp and we confirm availability.
+            Seating, tables, and light for a modern Nigerian house. Order on WhatsApp and we confirm availability.
           </p>
         </PageWrapper>
       </section>

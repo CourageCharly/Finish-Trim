@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#F7F4EF"/>
+  <text x="32" y="28" text-anchor="middle" fill="#1C1915" font-family="Georgia, Palatino, serif" font-size="13">Finish</text>
+  <text x="32" y="46" text-anchor="middle" fill="#1C1915" font-family="Georgia, Palatino, serif" font-size="12">&amp; Trim</text>
+</svg>

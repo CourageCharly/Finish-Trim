@@ -1,6 +1,6 @@
 import { messageLink } from "@/lib/site";
 
-export type ShopGroup = "Seating" | "Tables" | "Light" | "Cloth";
+export type ShopGroup = "Seating" | "Tables" | "Light";
 
 export type Product = {
   slug: string;
@@ -28,11 +28,6 @@ export const shopGroups: { id: ShopGroup; title: string; text: string }[] = [
     id: "Light",
     title: "Light",
     text: "Lamps and a pendant that keep the room soft after dusk.",
-  },
-  {
-    id: "Cloth",
-    title: "Cloth",
-    text: "Linen for the bed, in the same cloth as the suites.",
   },
 ];
 
@@ -136,16 +131,6 @@ export const products: Product[] = [
     alt: "A brass table lamp beside oat linen bedding",
     position: "object-[62%_28%]",
     group: "Light",
-  },
-  {
-    slug: "oat-linen",
-    name: "Oat linen",
-    price: "₦85,000",
-    detail: "Bedding in oat linen: a cover and pillow slips in the same cloth.",
-    image: "/images/bedroom-2.jpg",
-    alt: "Oat linen bedding on a walnut bed",
-    position: "object-center",
-    group: "Cloth",
   },
 ];
 
