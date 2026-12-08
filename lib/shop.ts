@@ -1,6 +1,6 @@
 import { messageLink } from "@/lib/site";
 
-export type ShopGroup = "Seating" | "Tables" | "Light";
+export type ShopGroup = "Seating" | "Tables";
 
 export type Product = {
   slug: string;
@@ -23,11 +23,6 @@ export const shopGroups: { id: ShopGroup; title: string; text: string }[] = [
     id: "Tables",
     title: "Tables",
     text: "Walnut and marble tables, made to sit with the seating.",
-  },
-  {
-    id: "Light",
-    title: "Light",
-    text: "Lamps and a pendant that keep the room soft after dusk.",
   },
 ];
 
@@ -101,36 +96,6 @@ export const products: Product[] = [
     alt: "A walnut dining table in a modern Nigerian dining room",
     position: "object-[32%_58%]",
     group: "Tables",
-  },
-  {
-    slug: "brass-floor-lamp",
-    name: "Brass floor lamp",
-    price: "₦165,000",
-    detail: "A slim brass floor lamp for the corner beside the sofa.",
-    image: "/images/shore-2.jpg",
-    alt: "A brass floor lamp beside a cream sofa",
-    position: "object-[46%_48%]",
-    group: "Light",
-  },
-  {
-    slug: "plaster-pendant",
-    name: "Plaster pendant",
-    price: "₦175,000",
-    detail: "A hand-finished plaster shade. It hangs once, over the dining table.",
-    image: "/images/dining-2.jpg",
-    alt: "A plaster pendant above a walnut dining table",
-    position: "object-[24%_18%]",
-    group: "Light",
-  },
-  {
-    slug: "brass-table-lamp",
-    name: "Brass table lamp",
-    price: "₦95,000",
-    detail: "A small brass lamp for the bedside, with a linen shade.",
-    image: "/images/bedroom-2.jpg",
-    alt: "A brass table lamp beside oat linen bedding",
-    position: "object-[62%_28%]",
-    group: "Light",
   },
 ];
 
