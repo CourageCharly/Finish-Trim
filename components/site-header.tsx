@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import PageWrapper from "@/components/page-wrapper";
-import { nav } from "@/lib/site";
+import { messageLink, nav } from "@/lib/site";
 import { cn } from "@/lib";
 
 export default function SiteHeader() {
@@ -63,9 +63,14 @@ export default function SiteHeader() {
               </Link>
             );
           })}
-          <Link href="/consultation" className="btn">
+          <a
+            href={messageLink("Hello Haven, I would like to talk about a project.")}
+            className="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Talk to us
-          </Link>
+          </a>
         </nav>
 
         <button
@@ -117,9 +122,14 @@ export default function SiteHeader() {
                 </Link>
               ))}
             </div>
-            <Link href="/consultation" className="btn self-start">
+            <a
+              href={messageLink("Hello Haven, I would like to talk about a project.")}
+              className="btn self-start"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Talk to us
-            </Link>
+            </a>
           </PageWrapper>
         </nav>
       ) : null}

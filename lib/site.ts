@@ -14,7 +14,6 @@ export function messageLink(text = "Hello Haven, I would like to send a message.
 
 export const consultation = {
   fee: "₦50,000",
-  bookingUrl: "https://calendar.google.com/calendar/u/0/r",
 };
 
 export const nav = [

@@ -1,6 +1,5 @@
-import Link from "next/link";
 import PageWrapper from "@/components/page-wrapper";
-import { consultation } from "@/lib/site";
+import { consultation, messageLink } from "@/lib/site";
 
 export default function InquireBand() {
   return (
@@ -14,12 +13,17 @@ export default function InquireBand() {
             Tell us about the house.
           </h2>
           <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
-            Book a consultation for {consultation.fee}. You choose a time, and we talk through the rooms, the timing, and what the house needs.
+            Book a consultation for {consultation.fee}. Message us on WhatsApp, and we talk through the rooms, the timing, and what the house needs.
           </p>
         </div>
-        <Link href="/consultation" className="btn">
+        <a
+          href={messageLink("Hello Haven, I would like to talk about a project.")}
+          className="btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Talk to us
-        </Link>
+        </a>
       </PageWrapper>
     </section>
   );

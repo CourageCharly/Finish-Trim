@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import PageWrapper from "@/components/page-wrapper";
-import { messageLink, nav, studio } from "@/lib/site";
+import { nav, studio } from "@/lib/site";
 
 export default function SiteFooter() {
   return (
@@ -36,16 +36,6 @@ export default function SiteFooter() {
               </a>
             </li>
           ))}
-          <li>
-            <a
-              className="outline-none hover:text-ivory/70 focus-visible:underline"
-              href={messageLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Message on WhatsApp
-            </a>
-          </li>
           <li>
             <a className="outline-none hover:text-ivory/70 focus-visible:underline" href={`mailto:${studio.email}`}>
               {studio.email}

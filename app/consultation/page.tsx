@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import PageWrapper from "@/components/page-wrapper";
 import Photo from "@/components/photo";
-import { consultation } from "@/lib/site";
+import { consultation, messageLink } from "@/lib/site";
 
 const rooms = [
   {
@@ -20,7 +20,7 @@ const rooms = [
 
 export const metadata: Metadata = {
   title: "Consultation",
-  description: `Book a Haven Interior Decor consultation for ${consultation.fee}. Talk to us opens Google Calendar.`,
+  description: `Book a Haven Interior Decor consultation for ${consultation.fee}. Talk to us opens WhatsApp.`,
 };
 
 export default function ConsultationPage() {
@@ -45,7 +45,7 @@ export default function ConsultationPage() {
                 Book a consultation
               </h1>
               <p className="mt-6 max-w-[36rem] text-base leading-relaxed text-muted sm:text-lg">
-                A scheduled conversation about the house. You choose the time on Google Calendar, and we talk through the rooms and what you want to change.
+                A conversation about the house. Message us on WhatsApp, and we talk through the rooms and what you want to change.
               </p>
               <p className="mt-10 text-[0.72rem] uppercase tracking-[0.18em] text-stone">
                 Consultation fee
@@ -53,7 +53,7 @@ export default function ConsultationPage() {
               <p className="mt-2 font-serif text-5xl text-ink">{consultation.fee}</p>
             </div>
             <a
-              href={consultation.bookingUrl}
+              href={messageLink("Hello Haven, I would like to book a consultation.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn self-start"

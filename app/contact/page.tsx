@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import PageWrapper from "@/components/page-wrapper";
 import Photo from "@/components/photo";
 import { messageLink, studio } from "@/lib/site";
@@ -67,35 +66,43 @@ export default function ContactPage() {
       </section>
 
       <section className="bg-sand">
-        <PageWrapper className="grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:gap-16 lg:py-24">
-          <div className="lg:col-span-4">
+        <PageWrapper className="grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:items-start lg:gap-16 lg:py-24">
+          <div className="lg:col-span-5">
             <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-stone">Message</p>
-            <h2 className="mt-3 font-serif text-4xl leading-tight text-ink sm:text-5xl">Write about the house.</h2>
-            <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
-              Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
-            </p>
-            <p className="mt-4 max-w-[36rem] text-base leading-relaxed text-muted">
-              To book a time,{" "}
-              <Link href="/consultation" className="text-ink outline-none focus-visible:underline">
-                talk to us
-              </Link>
-              .
-            </p>
-          </div>
-          <div className="lg:col-span-8 lg:pt-12">
             <a
               href={messageLink("Hello Haven, I would like to talk about a project.")}
-              className="btn"
+              className="btn mt-6"
               target="_blank"
               rel="noopener noreferrer"
             >
               Send a message
             </a>
-            <p className="mt-6 text-base text-ink">
-              <a className="outline-none focus-visible:underline" href={studio.phones[0].href}>
-                {studio.phones[0].label}
-              </a>
+            <h2 className="mt-8 font-serif text-4xl leading-tight text-ink sm:text-5xl">Write about the house.</h2>
+            <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
+              Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
             </p>
+            <p className="mt-4 max-w-[36rem] text-base leading-relaxed text-muted">
+              To book a time,{" "}
+              <a
+                href={messageLink("Hello Haven, I would like to book a consultation.")}
+                className="text-ink outline-none focus-visible:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                talk to us
+              </a>
+              .
+            </p>
+          </div>
+          <div className="overflow-hidden border border-line bg-ivory lg:col-span-7">
+            <iframe
+              title="Map of Ajah, Lagos"
+              src="https://maps.google.com/maps?q=Ajah,%20Lagos,%20Nigeria&z=14&output=embed"
+              className="h-[320px] w-full border-0 sm:h-[420px] lg:h-[460px]"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
           </div>
         </PageWrapper>
       </section>
