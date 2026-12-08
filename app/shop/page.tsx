@@ -14,7 +14,7 @@ export default function ShopPage() {
   return (
     <main className="bg-ivory">
       <section className="relative bg-sand">
-        <div className="relative h-[58vh] min-h-[420px] max-h-[680px]">
+        <div className="relative h-[38vh] min-h-[240px] max-h-[340px] sm:h-[58vh] sm:min-h-[420px] sm:max-h-[680px]">
           <Photo
             src="/images/parlor.jpg"
             alt="Accent chairs in a modern Nigerian lounge"

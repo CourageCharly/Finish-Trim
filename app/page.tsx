@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <main>
       <section className="bg-ivory">
-        <PageWrapper className="relative min-h-[100svh]">
+        <PageWrapper className="relative min-h-[68svh] sm:min-h-[100svh]">
           <Photo
             src="/images/shore.jpg"
             alt="A cream sofa in a modern Nigerian living room with marble floors and garden glass"
@@ -23,7 +23,7 @@ export default function Home() {
             fillParent
           />
           <div className="absolute inset-0 bg-gradient-to-b from-ivory/80 via-transparent to-ink/55" />
-          <div className="relative flex min-h-[100svh] flex-col justify-end pb-14 pt-28 sm:pb-16">
+          <div className="relative flex min-h-[68svh] flex-col justify-end pb-14 pt-28 sm:min-h-[100svh] sm:pb-16">
             <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-ivory">
               Interior decoration · Lagos
             </p>
@@ -83,7 +83,7 @@ export default function Home() {
       </section>
 
       <section className="bg-ivory">
-        <PageWrapper className="relative min-h-[70vh]">
+        <PageWrapper className="relative min-h-[44vh] sm:min-h-[70vh]">
           <Photo
             src="/images/dining.jpg"
             alt="Upholstered dining chairs around a walnut table in a modern Nigerian dining room"
@@ -91,7 +91,7 @@ export default function Home() {
             fillParent
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/50 to-transparent" />
-          <div className="relative flex min-h-[70vh] flex-col justify-end py-12">
+          <div className="relative flex min-h-[44vh] flex-col justify-end py-12 sm:min-h-[70vh]">
             <h2 className="font-serif text-3xl text-ivory sm:text-4xl">{dining.title}</h2>
             <p className="mt-1 text-sm text-ivory/85">
               {dining.location} · {dining.typology}

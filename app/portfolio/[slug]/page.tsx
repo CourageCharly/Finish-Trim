@@ -66,7 +66,7 @@ async function ProjectContent({ params }: Props) {
             alt={project.cover.alt}
             sizes="(min-width: 1280px) 1460px, 90vw"
             priority
-            className="aspect-[16/10] min-h-[280px] w-full sm:aspect-[16/8]"
+            className="aspect-[2/1] min-h-[200px] w-full sm:aspect-[16/8] sm:min-h-[280px]"
           />
         </PageWrapper>
       </section>

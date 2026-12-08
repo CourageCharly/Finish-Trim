@@ -12,7 +12,7 @@ export default function ContactPage() {
   return (
     <main className="bg-ivory">
       <section className="relative bg-sand">
-        <div className="relative h-[68vh] min-h-[460px] max-h-[760px]">
+        <div className="relative h-[42vh] min-h-[260px] max-h-[380px] sm:h-[68vh] sm:min-h-[460px] sm:max-h-[760px]">
           <Photo
             src="/images/shore-2.jpg"
             alt="A modern Nigerian living room seen from the garden"

@@ -15,7 +15,7 @@ export default function PortfolioPage() {
   return (
     <main className="bg-ivory">
       <section className="relative bg-sand">
-        <div className="relative h-[68vh] min-h-[460px] max-h-[760px]">
+        <div className="relative h-[42vh] min-h-[260px] max-h-[380px] sm:h-[68vh] sm:min-h-[460px] sm:max-h-[760px]">
           <Photo
             src="/images/kitchen.jpg"
             alt="A walnut and marble kitchen in a modern Nigerian house"
