@@ -8,6 +8,7 @@ import { products, orderLink } from "@/lib/shop";
 import { approach, projects, services } from "@/lib/site";
 
 const featured = [projects[0], projects[1], projects[2]];
+const dining = projects.find((project) => project.slug === "lantern-dining") ?? projects[0];
 
 export default function Home() {
   return (
@@ -90,9 +91,10 @@ export default function Home() {
             fillParent
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/50 to-transparent" />
-          <div className="relative flex min-h-[70vh] items-end py-12">
-            <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-ivory">
-              Banana Island Dining · Lagos
+          <div className="relative flex min-h-[70vh] flex-col justify-end py-12">
+            <h2 className="font-serif text-3xl text-ivory sm:text-4xl">{dining.title}</h2>
+            <p className="mt-1 text-sm text-ivory/85">
+              {dining.location} · {dining.typology}
             </p>
           </div>
         </PageWrapper>
