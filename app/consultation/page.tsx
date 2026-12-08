@@ -28,39 +28,33 @@ export default function ConsultationPage() {
     <main className="bg-ivory pt-16 sm:pt-20">
       <section>
         <PageWrapper className="py-12 sm:py-16 lg:py-24">
-          <article className="rise grid overflow-hidden border border-line lg:grid-cols-2">
-          <Photo
-            src="/images/shore.jpg"
-            alt="A cream sofa in a modern Nigerian living room"
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            priority
-            className="aspect-[4/3] lg:aspect-auto lg:min-h-[36rem]"
-          />
-          <div className="flex flex-col justify-between gap-10 p-8 sm:p-10 lg:p-14">
-            <div>
+          <article className="rise grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-6">
               <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-stone">
                 Consultation
               </p>
-              <h1 className="mt-4 font-serif text-5xl leading-[0.98] text-ink sm:text-6xl">
-                Book a consultation
+              <h1 className="mt-4 font-serif text-4xl leading-tight text-ink sm:text-5xl">
+                Tell us about the house.
               </h1>
-              <p className="mt-6 max-w-[36rem] text-base leading-relaxed text-muted sm:text-lg">
-                A conversation about the house. Message us on WhatsApp, and we talk through the rooms and what you want to change.
+              <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
+                Book a consultation for {consultation.fee}. Message us on WhatsApp, and we talk through the rooms, the timing, and what the house needs.
               </p>
-              <p className="mt-10 text-[0.72rem] uppercase tracking-[0.18em] text-stone">
-                Consultation fee
-              </p>
-              <p className="mt-2 font-serif text-5xl text-ink">{consultation.fee}</p>
+              <a
+                href={messageLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn mt-8"
+              >
+                Talk to us
+              </a>
             </div>
-            <a
-              href={messageLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn self-start"
-            >
-              Talk to us
-            </a>
-            </div>
+            <Photo
+              src="/images/shore.jpg"
+              alt="A cream sofa in a modern Nigerian living room"
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              priority
+              className="aspect-[4/3] lg:col-span-6"
+            />
           </article>
           <div className="rise mt-4 grid grid-cols-3 gap-3 sm:mt-6 sm:gap-4">
           {rooms.map((room) => (

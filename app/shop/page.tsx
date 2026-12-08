@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import InquireBand from "@/components/inquire-band";
 import PageWrapper from "@/components/page-wrapper";
 import Photo from "@/components/photo";
 import { orderLink, products, shopGroups } from "@/lib/shop";
@@ -82,6 +83,7 @@ export default function ShopPage() {
           </section>
         );
       })}
+      <InquireBand />
     </main>
   );
 }
