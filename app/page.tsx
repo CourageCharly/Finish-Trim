@@ -72,13 +72,6 @@ export default function Home() {
               <ProjectCard project={featured[2]} />
             </div>
           </div>
-
-          <Link
-            href="/portfolio"
-            className="btn mt-10 sm:hidden"
-          >
-            All projects
-          </Link>
         </PageWrapper>
       </section>
 
@@ -99,6 +92,14 @@ export default function Home() {
           </div>
         </PageWrapper>
       </section>
+
+      <div className="bg-ivory sm:hidden">
+        <PageWrapper className="pt-10">
+          <Link href="/portfolio" className="btn">
+            All projects
+          </Link>
+        </PageWrapper>
+      </div>
 
       <section className="bg-ivory">
         <PageWrapper className="py-20 sm:py-24 lg:py-32">
