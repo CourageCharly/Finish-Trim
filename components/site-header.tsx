@@ -122,14 +122,6 @@ export default function SiteHeader() {
                 </Link>
               ))}
             </div>
-            <a
-              href={messageLink()}
-              className="btn self-start"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Talk to us
-            </a>
           </PageWrapper>
         </nav>
       ) : null}
