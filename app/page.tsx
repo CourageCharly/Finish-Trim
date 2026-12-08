@@ -169,9 +169,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <Link href="/shop" className="btn mt-10 sm:hidden">
-            All pieces
-          </Link>
         </PageWrapper>
       </section>
 
