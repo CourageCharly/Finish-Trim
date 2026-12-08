@@ -2,12 +2,15 @@ export const studio = {
   name: "Haven",
   title: "Haven Interior Decor",
   email: "Couragecharly1@gmail.com",
-  phones: [
-    { label: "+234 903 443 7022", href: "tel:+2349034437022" },
-    { label: "+234 803 805 6097", href: "tel:+2348038056097" },
-  ],
+  location: "Ajah, Lagos",
+  phones: [{ label: "+2348034185437", href: "tel:+2348034185437" }],
+  whatsapp: "2348034185437",
   hours: "Monday to Friday, 8am – 5pm",
 };
+
+export function messageLink(text = "Hello Haven, I would like to send a message.") {
+  return `https://wa.me/${studio.whatsapp}?text=${encodeURIComponent(text)}`;
+}
 
 export const consultation = {
   fee: "₦50,000",

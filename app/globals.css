@@ -60,6 +60,12 @@
     max-width: 100%;
   }
 
+  /* Tailwind's preflight sets img { height: auto }, which collapses next/image fill photos. */
+  img[data-nimg="fill"] {
+    height: 100%;
+    max-width: none;
+  }
+
   .grid > * {
     min-width: 0;
   }

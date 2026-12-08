@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import InquiryForm from "@/components/inquiry-form";
 import PageWrapper from "@/components/page-wrapper";
 import Photo from "@/components/photo";
-import { studio } from "@/lib/site";
+import { messageLink, studio } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -36,7 +35,7 @@ export default function ContactPage() {
       </section>
 
       <section className="bg-ivory">
-        <PageWrapper className="grid gap-10 py-14 sm:py-16 md:grid-cols-3 lg:py-20">
+        <PageWrapper className="grid gap-10 py-14 sm:py-16 sm:grid-cols-2 lg:grid-cols-4 lg:py-20">
           <div className="rise border-t border-line pt-6">
             <h2 className="text-[0.72rem] uppercase tracking-[0.18em] text-stone">Phone</h2>
             <div className="mt-3 grid gap-1 text-base text-ink">
@@ -57,6 +56,10 @@ export default function ContactPage() {
             </a>
           </div>
           <div className="rise border-t border-line pt-6">
+            <h2 className="text-[0.72rem] uppercase tracking-[0.18em] text-stone">Location</h2>
+            <p className="mt-3 text-base text-ink">{studio.location}</p>
+          </div>
+          <div className="rise border-t border-line pt-6">
             <h2 className="text-[0.72rem] uppercase tracking-[0.18em] text-stone">Hours</h2>
             <p className="mt-3 max-w-[36rem] text-base text-ink">{studio.hours}</p>
           </div>
@@ -69,7 +72,7 @@ export default function ContactPage() {
             <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-stone">Message</p>
             <h2 className="mt-3 font-serif text-4xl leading-tight text-ink sm:text-5xl">Write about the house.</h2>
             <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
-              Share the rooms, the timing, and whether you need decoration, materials, or someone through installation. We answer within two working days.
+              Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
             </p>
             <p className="mt-4 max-w-[36rem] text-base leading-relaxed text-muted">
               To book a time,{" "}
@@ -79,8 +82,20 @@ export default function ContactPage() {
               .
             </p>
           </div>
-          <div className="lg:col-span-8">
-            <InquiryForm />
+          <div className="lg:col-span-8 lg:pt-12">
+            <a
+              href={messageLink("Hello Haven, I would like to talk about a project.")}
+              className="btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Send a message
+            </a>
+            <p className="mt-6 text-base text-ink">
+              <a className="outline-none focus-visible:underline" href={studio.phones[0].href}>
+                {studio.phones[0].label}
+              </a>
+            </p>
           </div>
         </PageWrapper>
       </section>

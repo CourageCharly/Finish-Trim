@@ -1,3 +1,5 @@
+import { messageLink } from "@/lib/site";
+
 export type ShopGroup = "Seating" | "Tables" | "Light" | "Cloth";
 
 export type Product = {
@@ -148,6 +150,5 @@ export const products: Product[] = [
 ];
 
 export function orderLink(name: string) {
-  const text = `Hello Haven, I would like to order the ${name}.`;
-  return `https://wa.me/2349034437022?text=${encodeURIComponent(text)}`;
+  return messageLink(`Hello Haven, I would like to order the ${name}.`);
 }
