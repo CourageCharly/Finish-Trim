@@ -20,7 +20,7 @@ const rooms = [
 
 export const metadata: Metadata = {
   title: "Consultation",
-  description: `Book a finish & Trim consultation for ${consultation.fee}. Talk to us opens WhatsApp.`,
+  description: `Book a Finish & Trim consultation for ${consultation.fee}. Talk to us opens WhatsApp.`,
 };
 
 export default function ConsultationPage() {
@@ -53,7 +53,7 @@ export default function ConsultationPage() {
               <p className="mt-2 font-serif text-5xl text-ink">{consultation.fee}</p>
             </div>
             <a
-              href={messageLink("Hello finish & Trim, I would like to book a consultation.")}
+              href={messageLink()}
               target="_blank"
               rel="noopener noreferrer"
               className="btn self-start"

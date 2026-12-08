@@ -27,7 +27,7 @@ const servicePhotos = [
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Residential decoration, styling, material direction, and project accompaniment from finish & Trim.",
+    "Residential decoration, styling, material direction, and project accompaniment from Finish & Trim.",
 };
 
 export default function ServicesPage() {

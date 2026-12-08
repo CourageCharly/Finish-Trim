@@ -9,7 +9,7 @@ export default function SiteFooter() {
       <PageWrapper className="grid gap-10 py-12 sm:py-14 lg:grid-cols-12 lg:gap-x-8 lg:py-16">
         <Image
           src="/images/logo.svg"
-          alt="finish & Trim"
+          alt="Finish & Trim"
           width={420}
           height={72}
           className="h-8 w-auto max-w-[220px] brightness-0 invert sm:h-9 lg:col-span-4"
@@ -46,7 +46,7 @@ export default function SiteFooter() {
       </PageWrapper>
       <PageWrapper className="border-t border-ivory/15 py-4">
         <p className="text-xs tracking-wide text-ivory/60">
-          <span className="text-ivory/45">© 2026 finish & Trim</span>
+          <span className="text-ivory/45">© 2026 Finish & Trim</span>
           <span className="mx-2 text-ivory/30" aria-hidden="true">
             ·
           </span>

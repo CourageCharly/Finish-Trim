@@ -149,6 +149,6 @@ export const products: Product[] = [
   },
 ];
 
-export function orderLink(name: string) {
-  return messageLink(`Hello finish & Trim, I would like to order the ${name}.`);
+export function orderLink() {
+  return messageLink();
 }

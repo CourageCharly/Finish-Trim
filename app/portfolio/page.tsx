@@ -8,7 +8,7 @@ import { projects } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Selected modern Nigerian houses by finish & Trim, from Ikoyi living rooms to Banana Island dining.",
+  description: "Selected modern Nigerian houses by Finish & Trim, from Ikoyi living rooms to Banana Island dining.",
 };
 
 export default function PortfolioPage() {

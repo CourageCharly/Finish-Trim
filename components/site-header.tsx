@@ -35,10 +35,10 @@ export default function SiteHeader() {
       )}
     >
       <PageWrapper className="flex h-16 items-center justify-between gap-6 sm:h-20">
-        <Link href="/" className="outline-none focus-visible:underline" aria-label="finish & Trim, home">
+        <Link href="/" className="outline-none focus-visible:underline" aria-label="Finish & Trim, home">
           <Image
             src="/images/logo.svg"
-            alt="finish & Trim"
+            alt="Finish & Trim"
             width={420}
             height={72}
             priority
@@ -64,7 +64,7 @@ export default function SiteHeader() {
             );
           })}
           <a
-            href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
+            href={messageLink()}
             className="btn"
             target="_blank"
             rel="noopener noreferrer"
@@ -123,7 +123,7 @@ export default function SiteHeader() {
               ))}
             </div>
             <a
-              href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
+              href={messageLink()}
               className="btn self-start"
               target="_blank"
               rel="noopener noreferrer"

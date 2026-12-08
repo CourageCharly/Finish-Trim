@@ -6,7 +6,7 @@ import { orderLink, products, shopGroups } from "@/lib/shop";
 export const metadata: Metadata = {
   title: "Shop",
   description:
-    "Sofas, chairs, tables, lamps, and linen from finish & Trim. Order on WhatsApp.",
+    "Sofas, chairs, tables, lamps, and linen from Finish & Trim. Order on WhatsApp.",
 };
 
 export default function ShopPage() {
@@ -68,7 +68,7 @@ export default function ShopPage() {
                       {product.detail}
                     </p>
                     <a
-                      href={orderLink(product.name)}
+                      href={orderLink()}
                       className="btn mt-5 self-start"
                       target="_blank"
                       rel="noopener noreferrer"

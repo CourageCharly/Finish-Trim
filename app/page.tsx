@@ -30,7 +30,7 @@ export default function Home() {
               A quieter kind of luxury
             </h1>
             <p className="mt-6 max-w-[36rem] text-base leading-relaxed text-ivory/90 sm:text-lg">
-              finish & Trim composes residential interiors with light, material, and proportion. We furnish, style, and stay through installation.
+              Finish & Trim composes residential interiors with light, material, and proportion. We furnish, style, and stay through installation.
             </p>
           </div>
         </PageWrapper>
@@ -161,7 +161,7 @@ export default function Home() {
                 />
                 <h3 className="mt-4 font-serif text-2xl text-ink">{product.name}</h3>
                 <p className="mt-1 text-sm text-stone">{product.price}</p>
-                <a href={orderLink(product.name)} className="btn mt-4" target="_blank" rel="noopener noreferrer">
+                <a href={orderLink()} className="btn mt-4" target="_blank" rel="noopener noreferrer">
                   Order
                 </a>
               </article>

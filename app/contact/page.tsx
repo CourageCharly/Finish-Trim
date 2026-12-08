@@ -5,7 +5,7 @@ import { messageLink, studio } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Send a message to finish & Trim about a residential decoration project.",
+  description: "Send a message to Finish & Trim about a residential decoration project.",
 };
 
 export default function ContactPage() {
@@ -74,7 +74,7 @@ export default function ContactPage() {
               Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
             </p>
             <a
-              href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
+              href={messageLink()}
               className="btn mt-8"
               target="_blank"
               rel="noopener noreferrer"
