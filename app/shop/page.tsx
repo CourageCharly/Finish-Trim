@@ -6,7 +6,7 @@ import { orderLink, products, shopGroups } from "@/lib/shop";
 export const metadata: Metadata = {
   title: "Shop",
   description:
-    "Sofas, chairs, tables, lamps, and linen from Haven Interior Decor. Order on WhatsApp.",
+    "Sofas, chairs, tables, lamps, and linen from finish & Trim. Order on WhatsApp.",
 };
 
 export default function ShopPage() {

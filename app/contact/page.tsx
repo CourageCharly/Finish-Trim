@@ -5,7 +5,7 @@ import { messageLink, studio } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Send a message to Haven Interior Decor about a residential decoration project.",
+  description: "Send a message to finish & Trim about a residential decoration project.",
 };
 
 export default function ContactPage() {
@@ -69,30 +69,18 @@ export default function ContactPage() {
         <PageWrapper className="grid gap-10 py-16 sm:py-20 lg:grid-cols-12 lg:items-start lg:gap-16 lg:py-24">
           <div className="lg:col-span-5">
             <p className="text-[0.72rem] font-medium uppercase tracking-[0.22em] text-stone">Message</p>
+            <h2 className="mt-3 font-serif text-4xl leading-tight text-ink sm:text-5xl">Write about the house.</h2>
+            <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
+              Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
+            </p>
             <a
-              href={messageLink("Hello Haven, I would like to talk about a project.")}
-              className="btn mt-6"
+              href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
+              className="btn mt-8"
               target="_blank"
               rel="noopener noreferrer"
             >
               Send a message
             </a>
-            <h2 className="mt-8 font-serif text-4xl leading-tight text-ink sm:text-5xl">Write about the house.</h2>
-            <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-muted">
-              Send a WhatsApp message about the rooms, the timing, and whether you need decoration, materials, or someone through installation.
-            </p>
-            <p className="mt-4 max-w-[36rem] text-base leading-relaxed text-muted">
-              To book a time,{" "}
-              <a
-                href={messageLink("Hello Haven, I would like to book a consultation.")}
-                className="text-ink outline-none focus-visible:underline"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                talk to us
-              </a>
-              .
-            </p>
           </div>
           <div className="overflow-hidden border border-line bg-ivory lg:col-span-7">
             <iframe

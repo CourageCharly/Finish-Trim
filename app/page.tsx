@@ -30,7 +30,7 @@ export default function Home() {
               A quieter kind of luxury
             </h1>
             <p className="mt-6 max-w-[36rem] text-base leading-relaxed text-ivory/90 sm:text-lg">
-              Haven composes residential interiors with light, material, and proportion. We furnish, style, and stay through installation.
+              finish & Trim composes residential interiors with light, material, and proportion. We furnish, style, and stay through installation.
             </p>
           </div>
         </PageWrapper>

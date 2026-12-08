@@ -17,7 +17,7 @@ export default function InquireBand() {
           </p>
         </div>
         <a
-          href={messageLink("Hello Haven, I would like to talk about a project.")}
+          href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
           className="btn"
           target="_blank"
           rel="noopener noreferrer"

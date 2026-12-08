@@ -27,7 +27,7 @@ const servicePhotos = [
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Residential decoration, styling, material direction, and project accompaniment from Haven Interior Decor.",
+    "Residential decoration, styling, material direction, and project accompaniment from finish & Trim.",
 };
 
 export default function ServicesPage() {

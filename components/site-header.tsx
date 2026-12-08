@@ -35,14 +35,14 @@ export default function SiteHeader() {
       )}
     >
       <PageWrapper className="flex h-16 items-center justify-between gap-6 sm:h-20">
-        <Link href="/" className="outline-none focus-visible:underline" aria-label="Haven, home">
+        <Link href="/" className="outline-none focus-visible:underline" aria-label="finish & Trim, home">
           <Image
-            src="/images/logo.png"
-            alt="Haven Interior Decor"
-            width={860}
-            height={290}
+            src="/images/logo.svg"
+            alt="finish & Trim"
+            width={420}
+            height={72}
             priority
-            className="h-11 w-auto max-w-[42vw] sm:h-14 sm:max-w-[220px]"
+            className="h-8 w-auto max-w-[52vw] sm:h-9 sm:max-w-[280px]"
           />
         </Link>
 
@@ -64,7 +64,7 @@ export default function SiteHeader() {
             );
           })}
           <a
-            href={messageLink("Hello Haven, I would like to talk about a project.")}
+            href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
             className="btn"
             target="_blank"
             rel="noopener noreferrer"
@@ -123,7 +123,7 @@ export default function SiteHeader() {
               ))}
             </div>
             <a
-              href={messageLink("Hello Haven, I would like to talk about a project.")}
+              href={messageLink("Hello finish & Trim, I would like to talk about a project.")}
               className="btn self-start"
               target="_blank"
               rel="noopener noreferrer"

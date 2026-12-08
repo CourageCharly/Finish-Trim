@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Outfit } from "next/font/google";
 import PageMotion from "@/components/page-motion";
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
+import { studio } from "@/lib/site";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -22,11 +23,10 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    default: "Haven Interior Decor",
-    template: "%s — Haven",
+    default: studio.title,
+    template: `%s — ${studio.name}`,
   },
-  description:
-    "Haven Interior Decor composes modern Nigerian homes and sells sofas, chairs, and finishing pieces. Monday to Friday, 8am – 5pm.",
+  description: `${studio.title} composes modern Nigerian homes and sells sofas, chairs, and finishing pieces. Monday to Friday, 8am – 5pm.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

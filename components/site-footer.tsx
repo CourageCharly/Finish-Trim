@@ -8,11 +8,11 @@ export default function SiteFooter() {
     <footer className="bg-haven-black text-ivory">
       <PageWrapper className="grid gap-10 py-12 sm:py-14 lg:grid-cols-12 lg:gap-x-8 lg:py-16">
         <Image
-          src="/images/logo.png"
-          alt="Haven Interior Decor"
-          width={860}
-          height={290}
-          className="h-11 w-auto max-w-[180px] brightness-0 invert sm:h-12 lg:col-span-4"
+          src="/images/logo.svg"
+          alt="finish & Trim"
+          width={420}
+          height={72}
+          className="h-8 w-auto max-w-[220px] brightness-0 invert sm:h-9 lg:col-span-4"
         />
         <nav className="lg:col-span-3 lg:col-start-6" aria-label="Footer">
           <ul className="grid gap-3">
@@ -46,7 +46,7 @@ export default function SiteFooter() {
       </PageWrapper>
       <PageWrapper className="border-t border-ivory/15 py-4">
         <p className="text-xs tracking-wide text-ivory/60">
-          <span className="text-ivory/45">© 2026 Haven Interior Decor</span>
+          <span className="text-ivory/45">© 2026 finish & Trim</span>
           <span className="mx-2 text-ivory/30" aria-hidden="true">
             ·
           </span>

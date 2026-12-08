@@ -1,14 +1,14 @@
 export const studio = {
-  name: "Haven",
-  title: "Haven Interior Decor",
-  email: "Couragecharly1@gmail.com",
+  name: "finish & Trim",
+  title: "finish & Trim",
+  email: "hello@finishandtrim.com",
   location: "Ajah, Lagos",
   phones: [{ label: "+2348034185437", href: "tel:+2348034185437" }],
   whatsapp: "2348034185437",
   hours: "Monday to Friday, 8am – 5pm",
 };
 
-export function messageLink(text = "Hello Haven, I would like to send a message.") {
+export function messageLink(text = "Hello finish & Trim, I would like to send a message.") {
   return `https://wa.me/${studio.whatsapp}?text=${encodeURIComponent(text)}`;
 }
 
