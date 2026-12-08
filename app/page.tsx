@@ -93,14 +93,6 @@ export default function Home() {
         </PageWrapper>
       </section>
 
-      <div className="bg-ivory sm:hidden">
-        <PageWrapper className="pt-10">
-          <Link href="/portfolio" className="btn">
-            All projects
-          </Link>
-        </PageWrapper>
-      </div>
-
       <section className="bg-ivory">
         <PageWrapper className="py-20 sm:py-24 lg:py-32">
           <div className="max-w-[36rem]">
